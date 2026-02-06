@@ -1,0 +1,568 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08AA6FD42F35C3DC00B1317B /* Secrets.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 5E1C1C9E2F5A4B6D8E9F0001 /* Secrets.xcconfig */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		08FB75282F347C50000B5761 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 08FB750F2F347C4D000B5761 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 08FB75162F347C4D000B5761;
+			remoteInfo = BitCoinWallet;
+		};
+		08FB75322F347C50000B5761 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 08FB750F2F347C4D000B5761 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 08FB75162F347C4D000B5761;
+			remoteInfo = BitCoinWallet;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		08FB75172F347C4D000B5761 /* BitCoinWallet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BitCoinWallet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		08FB75272F347C50000B5761 /* BitCoinWalletTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BitCoinWalletTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		08FB75312F347C50000B5761 /* BitCoinWalletUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BitCoinWalletUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E1C1C9E2F5A4B6D8E9F0001 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		08FB75192F347C4D000B5761 /* BitCoinWallet */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BitCoinWallet;
+			sourceTree = "<group>";
+		};
+		08FB752A2F347C50000B5761 /* BitCoinWalletTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BitCoinWalletTests;
+			sourceTree = "<group>";
+		};
+		08FB75342F347C50000B5761 /* BitCoinWalletUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BitCoinWalletUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		08FB75142F347C4D000B5761 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08FB75242F347C50000B5761 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08FB752E2F347C50000B5761 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		08FB750E2F347C4D000B5761 = {
+			isa = PBXGroup;
+			children = (
+				5E1C1C9E2F5A4B6D8E9F0001 /* Secrets.xcconfig */,
+				08FB75192F347C4D000B5761 /* BitCoinWallet */,
+				08FB752A2F347C50000B5761 /* BitCoinWalletTests */,
+				08FB75342F347C50000B5761 /* BitCoinWalletUITests */,
+				08FB75182F347C4D000B5761 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		08FB75182F347C4D000B5761 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				08FB75172F347C4D000B5761 /* BitCoinWallet.app */,
+				08FB75272F347C50000B5761 /* BitCoinWalletTests.xctest */,
+				08FB75312F347C50000B5761 /* BitCoinWalletUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		08FB75162F347C4D000B5761 /* BitCoinWallet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 08FB753B2F347C50000B5761 /* Build configuration list for PBXNativeTarget "BitCoinWallet" */;
+			buildPhases = (
+				08FB75132F347C4D000B5761 /* Sources */,
+				08FB75142F347C4D000B5761 /* Frameworks */,
+				08FB75152F347C4D000B5761 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				08FB75192F347C4D000B5761 /* BitCoinWallet */,
+			);
+			name = BitCoinWallet;
+			packageProductDependencies = (
+			);
+			productName = BitCoinWallet;
+			productReference = 08FB75172F347C4D000B5761 /* BitCoinWallet.app */;
+			productType = "com.apple.product-type.application";
+		};
+		08FB75262F347C50000B5761 /* BitCoinWalletTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 08FB753E2F347C50000B5761 /* Build configuration list for PBXNativeTarget "BitCoinWalletTests" */;
+			buildPhases = (
+				08FB75232F347C50000B5761 /* Sources */,
+				08FB75242F347C50000B5761 /* Frameworks */,
+				08FB75252F347C50000B5761 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				08FB75292F347C50000B5761 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				08FB752A2F347C50000B5761 /* BitCoinWalletTests */,
+			);
+			name = BitCoinWalletTests;
+			packageProductDependencies = (
+			);
+			productName = BitCoinWalletTests;
+			productReference = 08FB75272F347C50000B5761 /* BitCoinWalletTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		08FB75302F347C50000B5761 /* BitCoinWalletUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 08FB75412F347C50000B5761 /* Build configuration list for PBXNativeTarget "BitCoinWalletUITests" */;
+			buildPhases = (
+				08FB752D2F347C50000B5761 /* Sources */,
+				08FB752E2F347C50000B5761 /* Frameworks */,
+				08FB752F2F347C50000B5761 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				08FB75332F347C50000B5761 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				08FB75342F347C50000B5761 /* BitCoinWalletUITests */,
+			);
+			name = BitCoinWalletUITests;
+			packageProductDependencies = (
+			);
+			productName = BitCoinWalletUITests;
+			productReference = 08FB75312F347C50000B5761 /* BitCoinWalletUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		08FB750F2F347C4D000B5761 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					08FB75162F347C4D000B5761 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					08FB75262F347C50000B5761 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 08FB75162F347C4D000B5761;
+					};
+					08FB75302F347C50000B5761 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 08FB75162F347C4D000B5761;
+					};
+				};
+			};
+			buildConfigurationList = 08FB75122F347C4D000B5761 /* Build configuration list for PBXProject "BitCoinWallet" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 08FB750E2F347C4D000B5761;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 08FB75182F347C4D000B5761 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				08FB75162F347C4D000B5761 /* BitCoinWallet */,
+				08FB75262F347C50000B5761 /* BitCoinWalletTests */,
+				08FB75302F347C50000B5761 /* BitCoinWalletUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		08FB75152F347C4D000B5761 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				08AA6FD42F35C3DC00B1317B /* Secrets.xcconfig in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08FB75252F347C50000B5761 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08FB752F2F347C50000B5761 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		08FB75132F347C4D000B5761 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08FB75232F347C50000B5761 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		08FB752D2F347C50000B5761 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		08FB75292F347C50000B5761 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 08FB75162F347C4D000B5761 /* BitCoinWallet */;
+			targetProxy = 08FB75282F347C50000B5761 /* PBXContainerItemProxy */;
+		};
+		08FB75332F347C50000B5761 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 08FB75162F347C4D000B5761 /* BitCoinWallet */;
+			targetProxy = 08FB75322F347C50000B5761 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		08FB75392F347C50000B5761 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E1C1C9E2F5A4B6D8E9F0001 /* Secrets.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		08FB753A2F347C50000B5761 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E1C1C9E2F5A4B6D8E9F0001 /* Secrets.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		08FB753C2F347C50000B5761 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E1C1C9E2F5A4B6D8E9F0001 /* Secrets.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BitCoinWallet/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = taku.BitCoinWallet;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		08FB753D2F347C50000B5761 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E1C1C9E2F5A4B6D8E9F0001 /* Secrets.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BitCoinWallet/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = taku.BitCoinWallet;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		08FB753F2F347C50000B5761 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = taku.BitCoinWalletTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BitCoinWallet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BitCoinWallet";
+			};
+			name = Debug;
+		};
+		08FB75402F347C50000B5761 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = taku.BitCoinWalletTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BitCoinWallet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BitCoinWallet";
+			};
+			name = Release;
+		};
+		08FB75422F347C50000B5761 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = taku.BitCoinWalletUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BitCoinWallet;
+			};
+			name = Debug;
+		};
+		08FB75432F347C50000B5761 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = taku.BitCoinWalletUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BitCoinWallet;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		08FB75122F347C4D000B5761 /* Build configuration list for PBXProject "BitCoinWallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08FB75392F347C50000B5761 /* Debug */,
+				08FB753A2F347C50000B5761 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		08FB753B2F347C50000B5761 /* Build configuration list for PBXNativeTarget "BitCoinWallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08FB753C2F347C50000B5761 /* Debug */,
+				08FB753D2F347C50000B5761 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		08FB753E2F347C50000B5761 /* Build configuration list for PBXNativeTarget "BitCoinWalletTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08FB753F2F347C50000B5761 /* Debug */,
+				08FB75402F347C50000B5761 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		08FB75412F347C50000B5761 /* Build configuration list for PBXNativeTarget "BitCoinWalletUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08FB75422F347C50000B5761 /* Debug */,
+				08FB75432F347C50000B5761 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 08FB750F2F347C4D000B5761 /* Project object */;
+}
